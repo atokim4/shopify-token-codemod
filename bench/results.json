@@ -1,0 +1,414 @@
+{
+ "sdk": "@shopify/shopify-app-react-router 4.0.6",
+ "runs": 100,
+ "results": {
+  "stock | admin2": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "admin:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | admin5": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "5": 100
+   },
+   "invalidGrant": 400,
+   "failedCallers": 400,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 400
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | admin5-jitter": {
+   "runsWithDuplicateRefresh": 91,
+   "refreshCallsPerRun": {
+    "1": 9,
+    "2": 17,
+    "3": 28,
+    "4": 19,
+    "5": 27
+   },
+   "invalidGrant": 238,
+   "failedCallers": 238,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 238
+   },
+   "runsWithFailedCaller": 91,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | cron+webhook": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "webhook:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | cron+webhook-slowwrite": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "webhook:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | webhook5-jitter": {
+   "runsWithDuplicateRefresh": 91,
+   "refreshCallsPerRun": {
+    "1": 9,
+    "2": 27,
+    "3": 24,
+    "4": 25,
+    "5": 15
+   },
+   "invalidGrant": 210,
+   "failedCallers": 210,
+   "totalCallers": 500,
+   "failures": {
+    "webhook:throw 500": 210
+   },
+   "runsWithFailedCaller": 91,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock | expired-admin5": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "5": 100
+   },
+   "invalidGrant": 400,
+   "failedCallers": 400,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 400
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | admin2": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "admin:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | admin5": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "5": 100
+   },
+   "invalidGrant": 400,
+   "failedCallers": 400,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 400
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | admin5-jitter": {
+   "runsWithDuplicateRefresh": 91,
+   "refreshCallsPerRun": {
+    "1": 9,
+    "2": 17,
+    "3": 28,
+    "4": 19,
+    "5": 27
+   },
+   "invalidGrant": 238,
+   "failedCallers": 238,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 238
+   },
+   "runsWithFailedCaller": 91,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | cron+webhook": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "webhook:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | cron+webhook-slowwrite": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "2": 100
+   },
+   "invalidGrant": 100,
+   "failedCallers": 100,
+   "totalCallers": 200,
+   "failures": {
+    "webhook:throw 500": 100
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | webhook5-jitter": {
+   "runsWithDuplicateRefresh": 91,
+   "refreshCallsPerRun": {
+    "1": 9,
+    "2": 27,
+    "3": 24,
+    "4": 25,
+    "5": 15
+   },
+   "invalidGrant": 210,
+   "failedCallers": 210,
+   "totalCallers": 500,
+   "failures": {
+    "webhook:throw 500": 210
+   },
+   "runsWithFailedCaller": 91,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "stock, 2 instances | expired-admin5": {
+   "runsWithDuplicateRefresh": 100,
+   "refreshCallsPerRun": {
+    "5": 100
+   },
+   "invalidGrant": 400,
+   "failedCallers": 400,
+   "totalCallers": 500,
+   "failures": {
+    "admin:throw 500": 400
+   },
+   "runsWithFailedCaller": 100,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | admin2": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | admin5": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | admin5-jitter": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | cron+webhook": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | cron+webhook-slowwrite": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | webhook5-jitter": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease | expired-admin5": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | admin2": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | admin5": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | admin5-jitter": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | cron+webhook": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | cron+webhook-slowwrite": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 200,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | webhook5-jitter": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  },
+  "withRefreshLease, 2 instances | expired-admin5": {
+   "runsWithDuplicateRefresh": 0,
+   "refreshCallsPerRun": {
+    "1": 100
+   },
+   "invalidGrant": 0,
+   "failedCallers": 0,
+   "totalCallers": 500,
+   "failures": {},
+   "runsWithFailedCaller": 0,
+   "runsLostRefreshToken": 0,
+   "keeperErrors": 0
+  }
+ }
+}

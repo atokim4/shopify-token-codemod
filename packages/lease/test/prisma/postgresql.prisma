@@ -1,0 +1,39 @@
+// Test schema: the Session model from Shopify's app template + the lease model the codemod adds.
+generator client {
+  provider = "prisma-client-js"
+  output   = "./generated-postgresql"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("TEST_DATABASE_URL")
+}
+
+model Session {
+  id                  String    @id
+  shop                String
+  state               String
+  isOnline            Boolean   @default(false)
+  scope               String?
+  expires             DateTime?
+  accessToken         String
+  userId              BigInt?
+  firstName           String?
+  lastName            String?
+  email               String?
+  accountOwner        Boolean   @default(false)
+  locale              String?
+  collaborator        Boolean?  @default(false)
+  emailVerified       Boolean?  @default(false)
+  refreshToken        String?
+  refreshTokenExpires DateTime?
+}
+
+model ShopifyTokenLease {
+  shop            String    @id
+  holder          String?
+  leaseUntil      DateTime?
+  reauthReason    String?
+  reauthTokenHash String?
+  reauthAt        DateTime?
+}

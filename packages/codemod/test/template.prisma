@@ -1,0 +1,38 @@
+// Compile-test schema: generated to the default @prisma/client location, like a real app.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("TEST_DATABASE_URL")
+}
+
+model Session {
+  id                  String    @id
+  shop                String
+  state               String
+  isOnline            Boolean   @default(false)
+  scope               String?
+  expires             DateTime?
+  accessToken         String
+  userId              BigInt?
+  firstName           String?
+  lastName            String?
+  email               String?
+  accountOwner        Boolean   @default(false)
+  locale              String?
+  collaborator        Boolean?  @default(false)
+  emailVerified       Boolean?  @default(false)
+  refreshToken        String?
+  refreshTokenExpires DateTime?
+}
+
+model ShopifyTokenLease {
+  shop            String    @id
+  holder          String?
+  leaseUntil      DateTime?
+  reauthReason    String?
+  reauthTokenHash String?
+  reauthAt        DateTime?
+}

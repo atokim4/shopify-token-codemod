@@ -1,0 +1,26 @@
+{
+  "name": "shopify-token-codemod",
+  "version": "0.1.0",
+  "description": "Finds Shopify Admin API calls made with an offline token read straight from session storage and makes them refresh first (expiring offline tokens), with a dry-run report",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "shopify-token-codemod": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "ts-morph": "28.0.0",
+    "shopify-token-lease": "0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
